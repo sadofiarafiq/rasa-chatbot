@@ -1,0 +1,52 @@
+version: "3.1"
+
+intents:
+  - greet
+  - greet_urdu
+  - goodbye
+  - goodbye_urdu
+  - request_quote
+  - request_motivational_quote
+  - request_funny_quote
+  - thank
+  - thank_urdu
+
+responses:
+  utter_greet:
+  - text: "Hello! I'm your quote bot. Ask me for a quote!"
+
+  utter_greet_urdu:
+  - text: "Assalam o Alaikum! Main aap ko quotes dene ke liye hoon. Mujhse koi quote mangein!"
+  
+  utter_goodbye:
+  - text: "Goodbye! Remember to stay inspired!"
+  
+  utter_goodbye_urdu:
+  - text: "Allah Hafiz! Hamesha motivated rehein!"
+
+  utter_thank:
+  - text: "You're welcome! Come back anytime for more quotes."
+  
+  utter_thank_urdu:
+  - text: "Koi baat nahi! Jab chahen wapis aayein quotes ke liye."
+  
+  utter_quote:
+  - text: "The only way to do great work is to love what you do. - Steve Jobs"
+  - text: "Innovation distinguishes between a leader and a follower. - Steve Jobs"
+  - text: "The future belongs to those who believe in the beauty of their dreams. - Eleanor Roosevelt"
+  - text: "Success is not final, failure is not fatal: it is the courage to continue that counts. - Winston Churchill"
+  - text: "Believe you can and you're halfway there. - Theodore Roosevelt"
+  
+  utter_motivational_quote:
+  - text: "Don't watch the clock; do what it does. Keep going. - Sam Levenson"
+  - text: "The harder you work for something, the greater you'll feel when you achieve it."
+  - text: "Dream bigger. Do bigger. - Unknown"
+  
+  utter_funny_quote:
+  - text: "I'm not lazy, I'm on energy-saving mode."
+  - text: "I'm not arguing, I'm just explaining why I'm right."
+  - text: "Common sense is like deodorant. The people who need it most never use it."
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

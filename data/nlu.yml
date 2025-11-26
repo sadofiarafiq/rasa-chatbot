@@ -1,0 +1,83 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - hey there
+    - hi there
+
+- intent: greet_urdu
+  examples: |
+    - salam
+    - assalam o alaikum
+    - walaikum assalam
+    - kya hal hai
+    - aadaab
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - see you
+    - talk to you later
+    - gotta go
+    - catch you later
+
+- intent: goodbye_urdu
+  examples: |
+    - allah hafiz
+    - khuda hafiz
+    - phir milenge
+    - alvida
+
+- intent: request_quote
+  examples: |
+    - give me a quote
+    - tell me a quote
+    - I need a quote
+    - share a quote
+    - quote please
+    - can you give me a quote
+    - I want to hear a quote
+    - show me a quote
+    - any quotes?
+
+- intent: request_motivational_quote
+  examples: |
+    - give me a motivational quote
+    - I need motivation
+    - motivate me
+    - tell me something motivational
+    - I need inspiration
+    - inspire me
+    - motivational quote please
+
+- intent: request_funny_quote
+  examples: |
+    - tell me something funny
+    - give me a funny quote
+    - make me laugh
+    - funny quote please
+    - I need a laugh
+    - something humorous
+
+- intent: thank
+  examples: |
+    - thanks
+    - thank you
+    - thank you so much
+    - thanks a lot
+    - appreciate it
+
+- intent: thank_urdu
+  examples: |
+    - shukriya
+    - zabardast
+    - meherbani

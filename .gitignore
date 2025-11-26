@@ -1,0 +1,11 @@
+models/*
+*.tar.gz
+*.pyc
+__pycache__/
+.rasa/
+*.db
+*.db-shm
+*.db-wal
+.env
+venv/
+env/
